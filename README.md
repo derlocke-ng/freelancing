@@ -30,15 +30,14 @@ python3 -m http.server 8000
 # → http://localhost:8000/
 ```
 
-Die Fehlerseite (`404.html`) verweist per `<base href="/freelancing/">` auf das Projektverzeichnis
-von GitHub Pages – lokal unter `localhost:8000` sieht sie daher ungestylt aus. Das ist normal.
+Die Fehlerseite (`404.html`) verweist per `<base href="/">` auf das Wurzelverzeichnis der Domain.
 
 ## Veröffentlichen auf GitHub Pages
 
 1. Den Stand in den Branch `main` übernehmen (Pull Request mergen).
 2. Im Repository: **Settings → Pages → Build and deployment → Source: „Deploy from a branch“**,
    Branch **`main`**, Ordner **`/ (root)`**.
-3. Nach ein bis zwei Minuten ist die Seite unter **https://derlocke-ng.github.io/freelancing/** erreichbar.
+3. Nach ein bis zwei Minuten ist die Seite unter **https://derlocke.com/** erreichbar.
 
 `.nojekyll` sorgt dafür, dass GitHub die Dateien unverändert ausliefert.
 
@@ -74,15 +73,17 @@ weitere Projekte ergänzen (siehe unten).
 
 ## Eigene Domain
 
-1. Datei `CNAME` mit der Domain anlegen (z. B. `www.ihre-domain.de`) und beim DNS-Anbieter einen
-   CNAME auf `derlocke-ng.github.io` setzen.
-2. Die absolute Adresse `https://derlocke-ng.github.io/freelancing/` durch die neue Domain ersetzen –
+1. Datei `CNAME` mit der Domain anlegen (z. B. `www.ihre-domain.de`) und beim ## Eigene Domain
+
+Die Seite läuft unter **https://derlocke.com/** (Datei `CNAME`; Domain bei Porkbun,
+DNS bei Cloudflare ohne Proxy).
+
+Bei einem Domainwechsel:
+1. Domain in `CNAME` eintragen und beim DNS-Anbieter auf GitHub Pages zeigen lassen.
+2. Die absolute Adresse `https://derlocke.com/` durch die neue Domain ersetzen –
    sie steht in `canonical`, `og:url`, `og:image`, im JSON-LD, in `sitemap.xml` und `robots.txt`.
-3. In `404.html` `<base href="/freelancing/">` auf `<base href="/">` ändern.
 
-## Projekte ergänzen
-
-In `projekte.html` einen `<article class="card project js-project …">`-Block kopieren und anpassen:
+ck kopieren und anpassen:
 
 - `id` – Sprungziel, z. B. für Links von der Startseite (`projekte.html#mein-projekt`)
 - `data-cat` – Filter-Kategorien, durch Leerzeichen getrennt:
