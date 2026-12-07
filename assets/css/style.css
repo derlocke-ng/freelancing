@@ -1379,7 +1379,3 @@ code, kbd, samp { font-family: var(--font-mono); font-size: .9em; }
   .ph { outline: 1px dashed #999; background: none; color: #000; }
 }
 
-/* Pakete mit Festpreis (innerhalb von „Zusammenarbeit“) */
-.pakete { margin-top: clamp(56px, 7vw, 88px); scroll-margin-top: 90px; }
-.pakete .models { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
-.pakete .model .btn { align-self: flex-start; margin-top: 18px; }

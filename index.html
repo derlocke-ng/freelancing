@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
   <title>Maximilian Locke – IT Freelancer für Linux, Netzwerke &amp; Webdesign</title>
-  <meta name="description" content="IT-Freelancer für Linux-Server (Debian, Fedora CoreOS), Netzwerke &amp; VPN (WireGuard, OpenVPN, SoftEther), Webserver &amp; Datenbanken, WordPress, Automatisierung mit Bash &amp; Python, Container, Webseiten, Icons und betreutes Hosting.">
+  <meta name="description" content="Linux-Server, Netzwerke und VPN, Self-Hosting und schnelle Webseiten für kleine Betriebe und Vereine. Maximilian Locke, IT-Freelancer bei Nürnberg – Absprachen schriftlich, Preis vorher vereinbart.">
   <link rel="canonical" href="https://derlocke.com/">
   <meta name="theme-color" content="#0b0e13" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="Maximilian Locke – IT Freelancer">
   <meta property="og:title" content="Maximilian Locke – IT Freelancer für Linux, Netzwerke &amp; Webdesign">
-  <meta property="og:description" content="Linux-Server einrichten und betreuen, Netzwerke und VPNs, Webserver und Datenbanken, Webseiten, Icons und Hosting – mit über 25 Open-Source-Projekten als Referenz.">
+  <meta property="og:description" content="Linux-Server, Netzwerke und VPN, Self-Hosting und schnelle Webseiten für kleine Betriebe und Vereine. Über 30 Open-Source-Projekte als Referenz.">
   <meta property="og:url" content="https://derlocke.com/">
   <meta property="og:image" content="https://derlocke.com/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -33,7 +33,7 @@
     "name": "Maximilian Locke – IT Freelancer",
     "url": "https://derlocke.com/",
     "image": "https://derlocke.com/assets/img/og-image.png",
-    "description": "IT-Freelancer für Linux-Server, Netzwerke & VPN, Webserver & Datenbanken, Automatisierung mit Bash und Python, Container, Webseiten, Icons und betreutes Hosting.",
+    "description": "Linux-Server, Netzwerke und VPN, Self-Hosting und Webseiten für kleine Betriebe und Vereine.",
     "areaServed": { "@type": "Country", "name": "Deutschland" },
     "knowsAbout": ["Linux", "Debian", "Fedora CoreOS", "Proxmox VE", "WireGuard", "OpenVPN", "SoftEther VPN", "nftables", "Pi-hole", "Apache", "nginx", "PHP", "WordPress", "MariaDB", "MySQL", "PostgreSQL", "SQLite", "Docker", "Podman", "Nextcloud", "Matrix", "XMPP", "Bash", "Python", "JavaScript", "Webdesign", "Icon-Design", "Hosting"],
     "founder": {
@@ -62,7 +62,6 @@
         <ul>
           <li><a href="#leistungen">Leistungen</a></li>
           <li><a href="#hosting">Hosting</a></li>
-          <li><a href="#pakete">Pakete</a></li>
           <li><a href="#referenzen">Portfolio</a></li>
           <li><a href="#stack">Tech-Stack</a></li>
           <li><a href="#ablauf">Ablauf</a></li>
@@ -91,11 +90,10 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="status-pill"><span class="pulse" aria-hidden="true"></span>Verfügbar für neue Projekte</p>
-          <h1 id="hero-title">Server, die laufen.<br><span class="grad">Netzwerke, die sicher sind.</span></h1>
+          <h1 id="hero-title">Linux-Server und Netzwerke<br><span class="grad">für Betriebe und Vereine.</span></h1>
           <p class="lede">
-            Ich bin Maximilian Locke, IT-Freelancer mit Schwerpunkt <strong>Linux</strong> und <strong>Netzwerke</strong>.
-            Ich richte Server ein und betreue sie, baue VPNs, automatisiere wiederkehrende Aufgaben mit Bash und Python
-            und erstelle Webseiten und Icons – auf Wunsch mit Betreuung über das Projekt hinaus.
+            Ich richte Server und Netzwerke ein, betreibe Dienste wie Nextcloud oder Vaultwarden,
+            baue schnelle Webseiten und schreibe die Skripte, die das alles aktuell halten.
           </p>
           <div class="cta-row">
             <a class="btn btn--primary btn--lg" href="#kontakt">
@@ -105,10 +103,10 @@
             <a class="btn btn--ghost btn--lg" href="#referenzen">Portfolio ansehen</a>
           </div>
           <ul class="checks">
-            <li>Debian &amp; Fedora CoreOS</li>
-            <li>WireGuard &amp; OpenVPN</li>
-            <li>Docker &amp; Podman</li>
-            <li>Langfristige Betreuung</li>
+            <li>Absprachen schriftlich per E-Mail</li>
+            <li>Preis vorher vereinbart</li>
+            <li>Arbeit nachprüfbar auf GitHub</li>
+            <li>Remote oder im Raum Nürnberg</li>
           </ul>
         </div>
 
@@ -146,97 +144,64 @@
       </div>
     </section>
 
-    <!-- ============================== Zahlen ============================== -->
-    <section class="stats" aria-label="Kurz in Zahlen">
-      <div class="container stats-grid">
-        <a class="stat stat--link" href="projekte.html"><span class="stat-num">30+</span><span class="stat-label">Open-Source-Projekte, öffentlich auf GitHub</span><span class="stat-more">Alle Projekte ansehen →</span></a>
-        <div class="stat"><span class="stat-num">3</span><span class="stat-label">Server-Plattformen vollautomatisch installiert: Fedora CoreOS, uCore, Debian</span></div>
-        <div class="stat"><span class="stat-num">1 Datei</span><span class="stat-label">reicht kiwi-server, um Installationsmedien für alle Server eines Netzes zu bauen</span></div>
-        <div class="stat"><span class="stat-num">0</span><span class="stat-label">Cookies, Tracker und Drittanbieter auf dieser Website</span></div>
-      </div>
-    </section>
-
     <!-- ============================== Leistungen ============================== -->
     <section class="section" id="leistungen" aria-labelledby="leistungen-title">
       <div class="container">
         <header class="section-head">
           <p class="eyebrow">Leistungen</p>
           <h2 id="leistungen-title">Was ich anbiete</h2>
-          <p>Schwerpunkt sind Linux-Server und Netzwerke. Dazu kommen Webserver und Datenbanken, Automatisierung, Container, Webseiten und Icons – als einzelner Auftrag oder mit laufender Betreuung.</p>
+          <p>Als einzelner Auftrag oder mit laufender Betreuung.</p>
         </header>
 
         <div class="grid grid--3">
           <article class="card card--lift service service--focus reveal">
             <div class="service-top">
               <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></svg></span>
-              <span class="badge">Schwerpunkt</span>
             </div>
-            <h3>Linux-Server</h3>
-            <p>Einrichtung und Pflege von Servern mit Debian oder Fedora CoreOS: Installation, Absicherung, Updates, Backups, Fehlersuche. Bestehende Server übernehme ich ebenfalls.</p>
+            <h3>Linux-Server und Self-Hosting</h3>
+            <p>Debian oder Fedora CoreOS, eingerichtet per Skript statt von Hand. Nextcloud, Vaultwarden, ein Chat-Server oder Ihre eigene Anwendung laufen in Containern hinter einem Reverse Proxy – mit Updates und getesteten Backups. Bestehende Server übernehme ich nach einer Bestandsaufnahme.</p>
           </article>
           <article class="card card--lift service service--focus reveal">
             <div class="service-top">
               <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.6 17M12 11.5l5.4 5.5"/></svg></span>
-              <span class="badge">Schwerpunkt</span>
             </div>
-            <h3>Netzwerke und VPN</h3>
-            <p>Fernzugriff und Verbindungen zwischen Standorten mit WireGuard, OpenVPN oder SoftEther, Firewall-Regeln, eigenes DNS mit Werbefilter, interne Zertifikate.</p>
+            <h3>Netzwerk, VPN und Firewall</h3>
+            <p>WireGuard für den Fernzugriff und zwischen Standorten, Firewall-Regeln mit nftables, Pi-hole als DNS für das ganze Netz und eine eigene Zertifizierungsstelle für interne Dienste.</p>
           </article>
-          <article class="card card--lift service reveal">
-            <div class="service-top">
-              <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v6.5c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V5.5M4.5 12v6.5c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V12"/></svg></span>
-            </div>
-            <h3>Webserver und Datenbanken</h3>
-            <p>Apache (auch mit php-cgi) und nginx, PHP-Anwendungen und WordPress, Datenbanken mit MariaDB/MySQL, PostgreSQL oder SQLite.</p>
-          </article>
-          <article class="card card--lift service reveal">
-            <div class="service-top">
-              <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m7 9.5 3 2.5-3 2.5M13 15h4"/></svg></span>
-            </div>
-            <h3>Automatisierung</h3>
-            <p>Wiederkehrende Aufgaben als Bash- oder Python-Skript, zeitgesteuert per systemd-Timer: Backups, Updates, Installationen, Auswertungen.</p>
-          </article>
-          <article class="card card--lift service reveal">
-            <div class="service-top">
-              <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7.2v9.6L12 21l8-4.2V7.2L12 3Z"/><path d="M4 7.2 12 11.4l8-4.2M12 11.4V21"/></svg></span>
-            </div>
-            <h3>Container und Self-Hosting</h3>
-            <p>Dienste wie Nextcloud, Vaultwarden oder einen Chat-Server (Matrix, XMPP) einrichten und betreiben – in Containern mit Docker oder Podman, hinter einem Reverse Proxy mit HTTPS.</p>
-          </article>
-          <article class="card card--lift service reveal">
-            <div class="service-top">
-              <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5.2c0 4.4 2.9 8.2 7 9.8 4.1-1.6 7-5.4 7-9.8V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
-            </div>
-            <h3>Sicherheit</h3>
-            <p>Festplattenverschlüsselung mit LUKS, auch mit Entsperrung übers Netzwerk, SSH-Zugang nur mit Schlüsseln, Firewall, automatische Sicherheitsupdates, VPN-Kill-Switch für Laptops.</p>
-          </article>
-          <article class="card card--lift service reveal">
+          <article class="card card--lift service service--focus reveal">
             <div class="service-top">
               <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>
             </div>
-            <h3>Webseiten und Web-Apps</h3>
-            <p>Webseiten mit HTML, CSS und JavaScript, ohne Tracking und ohne Baukasten; Web-Apps mit Vue oder Node.js. Hosting auf eigenem Server oder kostenlos über GitHub Pages.</p>
+            <h3>Webseiten</h3>
+            <p>Schnelle Seiten aus HTML, CSS und etwas JavaScript, ohne Baukasten und ohne Tracking – auf Wunsch mit Anfrageformular, Terminbuchung oder Kalender-Abo. <a href="https://derlocke-ng.github.io/webdemos/">Beispiele ansehen</a></p>
+          </article>
+          <article class="card card--lift service service--focus reveal">
+            <div class="service-top">
+              <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m7 9.5 3 2.5-3 2.5M13 15h4"/></svg></span>
+            </div>
+            <h3>Skripte und Automatisierung</h3>
+            <p>Was regelmäßig von Hand passiert, wird ein Bash- oder Python-Skript mit systemd-Timer: Backups, Updates, Berichte, Installationen. Dokumentiert, damit Sie es auch ohne mich nachvollziehen können.</p>
           </article>
           <article class="card card--lift service reveal">
             <div class="service-top">
               <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="7" r="4"/><path d="M17 3l4.5 8h-9L17 3Z"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M13 17h8M17 13v8"/></svg></span>
             </div>
             <h3>Icons und Logos</h3>
-            <p>App-Icons, Favicons und Logos als SVG, auf Wunsch als zusammenhängendes Set in mehreren Varianten, mit PNG-Exporten in allen benötigten Größen.</p>
+            <p>Icons und Logos als SVG, einzeln oder als zusammenhängendes Set, mit PNG-Exporten in allen benötigten Größen.</p>
           </article>
           <article class="card card--lift service reveal">
             <div class="service-top">
               <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8.5 20h7M12 16v4"/></svg></span>
             </div>
             <h3>Linux-Arbeitsplätze</h3>
-            <p>Fedora Silverblue oder Bluefin einrichten – Software, Einstellungen, automatische Updates – und per Skript auf weitere Rechner übertragen.</p>
+            <p>Fedora Silverblue oder Bluefin für Büro-Rechner: einmal einrichten, per Skript auf weitere Rechner übertragen, Updates laufen im Hintergrund.</p>
           </article>
         </div>
 
         <div class="banner reveal">
           <div>
-            <h3>Nicht dabei?</h3>
-            <p>Beschreiben Sie kurz, worum es geht – ich sage Ihnen, ob ich helfen kann.</p>
+            <h3>Etwas anderes?</h3>
+            <p>Schreiben Sie mir kurz, worum es geht. Wenn es nicht zu mir passt, sage ich es Ihnen.</p>
           </div>
           <a class="btn btn--ghost" href="#kontakt">
             Anliegen schildern
@@ -252,7 +217,7 @@
         <header class="section-head">
           <p class="eyebrow">Hosting</p>
           <h2 id="hosting-title">Hosting mit Betreuung</h2>
-          <p>Ich richte den Dienst ein, betreibe ihn und halte ihn aktuell. Ihre Daten können Sie jederzeit vollständig exportieren.</p>
+          <p>Ich richte den Dienst ein, betreibe ihn und halte ihn aktuell. Ihre Daten können Sie jederzeit exportieren.</p>
         </header>
 
         <div class="hosting-grid">
@@ -305,7 +270,7 @@
               <li>Sicherheitsupdates mit festem Wartungsfenster</li>
               <li>Regelmäßige Backups, Wiederherstellung getestet</li>
               <li>HTTPS-Zertifikate, automatisch erneuert</li>
-              <li>Überwachung, ob die Dienste laufen</li>
+              <li>Überwachung der Dienste</li>
               <li>Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO)</li>
               <li>Datenexport jederzeit</li>
               <li>Ein fester Ansprechpartner</li>
@@ -344,10 +309,10 @@
             <p>Für klar umrissene Vorhaben mit festem Ziel.</p>
             <ul class="checklist">
               <li>Neue Server- oder Netzwerkumgebung</li>
-              <li>Webseite, Web-App oder Icon-Set</li>
+              <li>Webseite oder Icon-Set</li>
               <li>Automatisierung bestehender Abläufe</li>
             </ul>
-            <p class="model-price"><span>Fester Umfang, fester Preis, feste Termine</span></p>
+            <p class="model-price"><span>Festpreis, Umfang vorher schriftlich vereinbart</span></p>
           </article>
 
           <article class="card model model--featured reveal">
@@ -365,68 +330,6 @@
         </div>
         <p class="fineprint">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung).</p>
       
-        <div class="pakete" id="pakete">
-          <header class="section-head">
-            <p class="eyebrow">Pakete</p>
-            <h2 id="pakete-title">Festpreise für häufige Aufgaben</h2>
-            <p>Sie wissen, was Sie brauchen? Dann wählen Sie ein Paket und beschreiben kurz Ihre Ausgangslage. Sie bekommen ein verbindliches Angebot per E-Mail – ganz ohne Termin. Los geht es nach der Vorauszahlung.</p>
-          </header>
-
-          <div class="models">
-            <article class="card model reveal">
-              <p class="model-kicker">Prüfen</p>
-              <h3>Server-Check</h3>
-              <p>Ein schriftlicher Bericht zu Ihrem Linux-Server, mit klaren Empfehlungen nach Dringlichkeit.</p>
-              <ul class="checklist">
-                <li>Updates, Firewall, SSH-Zugang, laufende Dienste</li>
-                <li>Backups: vorhanden, aktuell, wiederherstellbar?</li>
-                <li>Bericht als PDF – umsetzen können Sie selbst oder mit mir</li>
-              </ul>
-              <p class="model-price"><span>ab 180 € je Server</span></p>
-              <a class="btn btn--ghost btn--sm" href="#kontakt" data-paket="Paket: Server-Check">Paket anfragen</a>
-            </article>
-
-            <article class="card model reveal">
-              <p class="model-kicker">Einrichten</p>
-              <h3>Nextcloud oder Vaultwarden</h3>
-              <p>Eigene Cloud für Dateien, Kalender und Kontakte – oder ein Passwort-Manager für Familie, Verein oder Team.</p>
-              <ul class="checklist">
-                <li>Betrieb in der EU, mit HTTPS und täglichem Backup</li>
-                <li>Benutzer angelegt, Apps auf den Geräten verbunden</li>
-                <li>Kurzanleitung für Ihre Nutzer</li>
-              </ul>
-              <p class="model-price"><span>Einrichtung ab 290 € · Betrieb ab 15 € im Monat</span></p>
-              <a class="btn btn--ghost btn--sm" href="#kontakt" data-paket="Paket: Nextcloud oder Vaultwarden">Paket anfragen</a>
-            </article>
-
-            <article class="card model reveal">
-              <p class="model-kicker">Verbinden</p>
-              <h3>WireGuard-Fernzugriff</h3>
-              <p>Sicher von unterwegs ins Büro- oder Heimnetz – auf Server, Router oder Fritzbox.</p>
-              <ul class="checklist">
-                <li>VPN-Zugang eingerichtet und getestet</li>
-                <li>Bis zu fünf Geräte, Handys per QR-Code</li>
-                <li>Anleitung zum Hinzufügen weiterer Geräte</li>
-              </ul>
-              <p class="model-price"><span>ab 240 €</span></p>
-              <a class="btn btn--ghost btn--sm" href="#kontakt" data-paket="Paket: WireGuard-Fernzugriff">Paket anfragen</a>
-            </article>
-
-            <article class="card model reveal">
-              <p class="model-kicker">Gestalten</p>
-              <h3>Website ohne Tracking</h3>
-              <p>Bis zu fünf Seiten, schnell und ohne Baukasten – so wie meine <a href="https://derlocke-ng.github.io/webdemos/">Beispielseiten</a>.</p>
-              <ul class="checklist">
-                <li>Gestaltung passend zu Ihrem Betrieb oder Verein</li>
-                <li>Anfrageformular, Impressum- und Datenschutzseite eingebunden</li>
-                <li>Hosting in der EU, auf Wunsch mit Pflege</li>
-              </ul>
-              <p class="model-price"><span>ab 490 € · Hosting ab 8 € im Monat</span></p>
-              <a class="btn btn--ghost btn--sm" href="#kontakt" data-paket="Paket: Website ohne Tracking">Paket anfragen</a>
-            </article>
-          </div>
-          <p class="fineprint">Alle Preise sind Endpreise; gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Der genaue Preis steht im Angebot, das Sie nach Ihrer Beschreibung erhalten.</p>
-        </div>
       </div>
     </section>
 
@@ -487,8 +390,8 @@
             <p>So sieht eine Website von mir aus: kein Baukasten, keine Stockfotos, keine Tracker – dafür Inhalte, die den Besuchern direkt weiterhelfen.</p>
             <ul class="checklist">
               <li><strong>Schreinerei:</strong> Werkzeichnungen mit Maßen statt Stockfotos, Anfrage mit Maßen und Holzart</li>
-              <li><strong>Turnverein:</strong> Trainingsplan zum Filtern, „Heute in der Halle“ und eine Farbe pro Abteilung</li>
-              <li><strong>Physiotherapie:</strong> Körperkarte „Wo tut es weh?“ und Terminanfrage ohne Telefon</li>
+              <li><strong>Turnverein:</strong> Trainingsplan zum Filtern, „Heute in der Halle“ und Trainingszeiten als Kalender-Abo fürs Handy</li>
+              <li><strong>Physiotherapie:</strong> Körperkarte „Wo tut es weh?“ und Online-Terminbuchung mit freien Zeiten</li>
               <li>Jede Seite unter 200&nbsp;KB, ohne Cookies und ohne Anfragen an fremde Server</li>
             </ul>
             <ul class="chips">
@@ -703,83 +606,58 @@
         <header class="section-head">
           <p class="eyebrow">Tech-Stack</p>
           <h2 id="stack-title">Womit ich arbeite</h2>
-          <p>Die Werkzeuge, die ich einsetze, und wofür ich sie bisher genutzt habe. Die Liste ist nicht vollständig – wenn Ihr System fehlt, fragen Sie einfach nach.</p>
+          <p>Fehlt Ihr System? Fragen Sie nach.</p>
         </header>
         <ul class="skills">
           <li class="skill reveal">
-            <h3>Linux-Server <span class="badge">Schwerpunkt</span></h3>
-            <p class="skill-tools">Debian, Fedora CoreOS, uCore, Proxmox VE, systemd</p>
-            <p class="skill-use">Server einrichten und pflegen. Unbeaufsichtigte Installation per Preseed bzw. Ignition, automatische Updates mit Neustart im Wartungsfenster, virtuelle Maschinen und LXC-Container unter Proxmox.</p>
+            <h3>Server</h3>
+            <p class="skill-tools">Debian, Fedora CoreOS, uCore, Proxmox VE</p>
+            <p class="skill-use">Unbeaufsichtigte Installation per Preseed oder Ignition, Updates mit Neustart im Wartungsfenster.</p>
           </li>
           <li class="skill reveal">
-            <h3>VPN <span class="badge">Schwerpunkt</span></h3>
-            <p class="skill-tools">WireGuard, wg-easy, OpenVPN, SoftEther VPN, gluetun</p>
-            <p class="skill-use">Fernzugriff und Verbindungen zwischen Standorten. Ein WireGuard-Mesh mit zentralem Zugangspunkt und Ausgang über einen VPN-Anbieter (<a href="projekte.html#kiwi-server">kiwi-server</a>), ein Kill-Switch für den Desktop (<a href="projekte.html#kiwi-killswitch">kiwi-killswitch</a>).</p>
-          </li>
-          <li class="skill reveal">
-            <h3>Firewall, DNS und Routing <span class="badge">Schwerpunkt</span></h3>
-            <p class="skill-tools">nftables, iptables, Pi-hole, systemd-resolved, NetworkManager, OpenWrt</p>
-            <p class="skill-use">Firewall-Regeln für Server und Gateways, netzweites DNS mit Werbefilter, Schutz vor DNS-Lecks, LAN-Gateways, die ihren Verkehr durch ein VPN leiten.</p>
-          </li>
-          <li class="skill reveal">
-            <h3>Webserver, PHP und WordPress</h3>
-            <p class="skill-tools">Apache (auch mit php-cgi), nginx, PHP, WordPress</p>
-            <p class="skill-use">Webseiten, PHP-Anwendungen und WordPress betreiben; nginx als Reverse Proxy mit HTTPS vor Container-Diensten.</p>
-          </li>
-          <li class="skill reveal">
-            <h3>Datenbanken</h3>
-            <p class="skill-tools">MariaDB, MySQL, PostgreSQL, SQLite</p>
-            <p class="skill-use">Datenbanken für Web-Anwendungen einrichten, sichern und umziehen.</p>
+            <h3>Netzwerk</h3>
+            <p class="skill-tools">WireGuard, OpenVPN, SoftEther, nftables, Pi-hole, OpenWrt</p>
+            <p class="skill-use">VPN zwischen Standorten und für unterwegs, Firewall auf Servern und Gateways, DNS mit Werbefilter.</p>
           </li>
           <li class="skill reveal">
             <h3>Container</h3>
-            <p class="skill-tools">Docker, Docker Compose, Podman (auch rootless, Quadlets), Portainer</p>
-            <p class="skill-use">Dienste als Podman-Quadlets unter systemd oder als Compose-Stacks betreiben (<a href="projekte.html#kiwi-modules">kiwi-modules</a>), eigene Images bauen und per GitHub Actions veröffentlichen (<a href="projekte.html#tangpod">tangpod</a>), getrennte Container-Netze mit eigener Firewall (<a href="projekte.html#kiwi-fox">kiwi-fox</a>).</p>
+            <p class="skill-tools">Podman (rootless, Quadlets), Docker, Compose</p>
+            <p class="skill-use">Dienste als systemd-Units oder Compose-Stacks, eigene Images per CI gebaut.</p>
           </li>
           <li class="skill reveal">
-            <h3>Selbst gehostete Dienste</h3>
-            <p class="skill-tools">Nextcloud, Vaultwarden, Matrix, XMPP, Pi-hole, Tang, SFTP</p>
-            <p class="skill-use">Cloud, Passwort-Manager, Chat-Server und mehr auf eigener Hardware oder einem vServer, hinter Reverse Proxy und VPN.</p>
+            <h3>Dienste</h3>
+            <p class="skill-tools">Nextcloud, Vaultwarden, Matrix, XMPP</p>
+            <p class="skill-use">Hinter nginx mit HTTPS, mit Backups und Updates.</p>
           </li>
           <li class="skill reveal">
-            <h3>Sicherheit und Verschlüsselung</h3>
-            <p class="skill-tools">LUKS, Clevis/Tang, OpenSSH, OpenSSL</p>
-            <p class="skill-use">Festplatten verschlüsseln und übers Netzwerk entsperren, SSH-Zugang nur mit Schlüsseln oder Zertifikaten, eigene Zertifizierungsstelle für interne HTTPS-Dienste.</p>
+            <h3>Web und Datenbanken</h3>
+            <p class="skill-tools">nginx, Apache, PHP, WordPress, MariaDB, PostgreSQL, SQLite</p>
+            <p class="skill-use">Betrieb, Umzug und Sicherung von Webseiten und Web-Anwendungen.</p>
           </li>
           <li class="skill reveal">
-            <h3>Automatisierung</h3>
-            <p class="skill-tools">Bash, Python, systemd-Units und -Timer, Jinja2, GitHub Actions, pytest, shellcheck, Playwright</p>
-            <p class="skill-use">Skripte für wiederkehrende Aufgaben, Konfigurationen aus Vorlagen erzeugen, zeitgesteuerte Jobs, Builds und Tests in der CI – von geprüften Shell-Skripten bis zu Browser-Tests.</p>
+            <h3>Sicherheit</h3>
+            <p class="skill-tools">OpenSSH, LUKS, Clevis/Tang, OpenSSL</p>
+            <p class="skill-use">SSH nur mit Schlüsseln, verschlüsselte Laufwerke mit Entsperrung übers Netz, eigene Zertifizierungsstelle.</p>
           </li>
           <li class="skill reveal">
-            <h3>Linux-Arbeitsplätze</h3>
-            <p class="skill-tools">Fedora Silverblue, Bluefin, GNOME, Flatpak, rpm-ostree</p>
-            <p class="skill-use">Image-basierte Desktops einrichten und per Skript auf weitere Rechner übertragen (<a href="projekte.html#ensconce">ensconce</a>), Software über Git-Kataloge verteilen (<a href="projekte.html#kiwi-updater">kiwi-updater</a>).</p>
-          </li>
-          <li class="skill reveal">
-            <h3>Programmiersprachen</h3>
+            <h3>Sprachen</h3>
             <p class="skill-tools">Bash, Python, JavaScript, TypeScript, PHP, Go, Rust</p>
-            <p class="skill-use">Bash und Python für Werkzeuge und Automatisierung, JavaScript für Web-Apps. Mit TypeScript, PHP, Go und Rust habe ich ebenfalls gearbeitet.</p>
+            <p class="skill-use">Bash und Python für Werkzeuge und Automatisierung, JavaScript und TypeScript fürs Web. Mit PHP, Go und Rust habe ich ebenfalls gearbeitet.</p>
           </li>
           <li class="skill reveal">
-            <h3>Web-Frontend</h3>
-            <p class="skill-tools">HTML, CSS, JavaScript, TypeScript, React 19, Vue 3, Vite, Node.js</p>
-            <p class="skill-use">Webseiten ohne Framework und ohne Tracking, Web-Apps mit React oder Vue, ein eigenes App-Framework (<a href="projekte.html#kiwi-framework">kiwi-framework</a>), Static-Site-Generatoren in Node.js und Bash.</p>
+            <h3>Frontend</h3>
+            <p class="skill-tools">HTML, CSS, React, Vue, Vite, Node.js</p>
+            <p class="skill-use">Statische Seiten ohne Framework, Web-Apps mit React oder Vue.</p>
           </li>
           <li class="skill reveal">
-            <h3>Peer-to-Peer</h3>
-            <p class="skill-tools">nostr, Blossom, Gun.js (SEA), IPFS, WebRTC (PeerJS)</p>
-            <p class="skill-use">Web-Apps ohne zentralen Server: geteilte Listen und Dateiversand (<a href="projekte.html#armory">Armory</a>), verschlüsselter Chat (<a href="projekte.html#enigmajs">EnigmaJS</a>), Pinnwand (<a href="projekte.html#devboard">DevBoard</a>), Netzwerkspiel (<a href="projekte.html#pongjs">pongjs</a>).</p>
+            <h3>Desktop</h3>
+            <p class="skill-tools">GNOME, GTK4/libadwaita, Fedora Silverblue, Bluefin, Flatpak</p>
+            <p class="skill-use">Eigene GTK-Apps für meine Werkzeuge, eingerichtete Arbeitsplätze für Büros.</p>
           </li>
           <li class="skill reveal">
-            <h3>Desktop-Apps</h3>
-            <p class="skill-tools">Python mit GTK4/libadwaita, GNOME-Shell-Erweiterungen</p>
-            <p class="skill-use">Oberflächen für die eigenen Werkzeuge, etwa die Einstellungs-App von kiwi-killswitch und die App-Übersicht von kiwi-updater.</p>
-          </li>
-          <li class="skill reveal">
-            <h3>Grafik und Icons</h3>
-            <p class="skill-tools">SVG, rsvg-convert</p>
-            <p class="skill-use">Icon-Sets und Logos als SVG, PNG-Exporte in allen Größen per Skript (<a href="projekte.html#kiwi-icons">kiwi-icons</a>).</p>
+            <h3>Werkzeuge</h3>
+            <p class="skill-tools">Git, GitHub Actions, shellcheck, pytest, Playwright, SVG</p>
+            <p class="skill-use">Tests und Builds in der CI, Icons als SVG mit Export per Skript.</p>
           </li>
         </ul>
       </div>
@@ -795,19 +673,19 @@
         <div class="principles">
           <div class="principle reveal">
             <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9"/><path d="M18.5 3.5v3.6h-3.6M5.5 20.5v-3.6h3.6"/></svg></span>
-            <div><h3>Skripte statt Handarbeit</h3><p>Server richte ich per Skript bzw. Konfigurationsdatei ein. So bleibt nachvollziehbar, was eingerichtet ist, und ein System lässt sich bei Bedarf neu aufsetzen.</p></div>
+            <div><h3>Skripte statt Handarbeit</h3><p>Server richte ich per Skript oder Konfigurationsdatei ein. Damit ist dokumentiert, was läuft, und ein System lässt sich jederzeit neu aufsetzen.</p></div>
           </div>
           <div class="principle reveal">
             <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
-            <div><h3>Sie bekommen alles</h3><p>Zugangsdaten, Dokumentation und auf Wunsch die Skripte. Sie sind nicht von mir abhängig.</p></div>
+            <div><h3>Sie bekommen alles</h3><p>Zugangsdaten, Dokumentation und Skripte gehören Ihnen. Sie können jederzeit ohne mich weitermachen.</p></div>
           </div>
           <div class="principle reveal">
             <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5.5" r="2.5"/><circle cx="6" cy="18.5" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8v8M18 10.5c0 4.5-6 3.5-11 6.2"/></svg></span>
-            <div><h3>Freie Software</h3><p>Ich setze auf Open Source: keine Lizenzkosten, und Ihre Daten bleiben in offenen Formaten exportierbar.</p></div>
+            <div><h3>Freie Software</h3><p>Ich setze Open-Source-Software ein. Es fallen keine Lizenzkosten an, und Ihre Daten liegen in offenen Formaten.</p></div>
           </div>
           <div class="principle reveal">
             <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5.2c0 4.4 2.9 8.2 7 9.8 4.1-1.6 7-5.4 7-9.8V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
-            <div><h3>Absicherung gehört dazu</h3><p>SSH-Schlüssel statt Passwörter, Firewall und automatische Sicherheitsupdates sind Teil jeder Einrichtung.</p></div>
+            <div><h3>Absicherung gehört dazu</h3><p>SSH-Schlüssel statt Passwörtern, eine Firewall und automatische Sicherheitsupdates richte ich immer mit ein.</p></div>
           </div>
           <div class="principle reveal">
             <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 8.7 4.2 9.7 7a12.4 12.4 0 0 1-3.1 4.3M6.6 6.6C4.4 8 2.9 10.1 2.3 12c1 2.8 4.7 7 9.7 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></span>
@@ -815,7 +693,7 @@
           </div>
           <div class="principle reveal">
             <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1-4.4A8.5 8.5 0 1 1 20.5 12Z"/></svg></span>
-            <div><h3>Schriftlich und nachvollziehbar</h3><p>Absprachen laufen per E-Mail oder Chat: Sie antworten, wann es Ihnen passt, und alles ist dokumentiert. Vorab gibt es eine realistische Schätzung – und wenn eine Aufgabe nicht zu meinen Kenntnissen passt, sage ich das.</p></div>
+            <div><h3>Schriftlich und nachvollziehbar</h3><p>Absprachen laufen per E-Mail oder Chat. Sie antworten, wann es Ihnen passt, und alles ist festgehalten. Passt eine Aufgabe nicht zu mir, sage ich es vorher.</p></div>
           </div>
         </div>
       </div>
@@ -866,7 +744,7 @@
           <p class="eyebrow">Über mich</p>
           <h2 id="about-title">Hallo, ich bin Maximilian.</h2>
           <p>Ich betreue Linux-Server und Netzwerke und schreibe die Werkzeuge dafür oft selbst. Unter dem Namen <strong>derlocke</strong> entwickle ich <a href="https://kiwi-network.eu">Kiwi Network</a>, Open-Source-Werkzeuge für private Netzwerke und Linux-Arbeitsplätze – darunter kiwi-server, das Server aus einer Konfigurationsdatei aufsetzt, und kiwi-killswitch, einen VPN-Kill-Switch für GNOME.</p>
-          <p>Als Freelancer übernehme ich am liebsten überschaubare Projekte, die ich danach weiter betreue. Meine Kunden sollen wissen, an wen sie sich wenden können, wenn etwas nicht funktioniert.</p>
+          <p>Am liebsten übernehme ich überschaubare Projekte und betreue sie danach weiter. Wenn etwas nicht funktioniert, wissen Sie, an wen Sie sich wenden.</p>
           <p>Ich arbeite remote für Kunden in ganz Deutschland und vor Ort im Raum Nürnberg – Fürth – Erlangen.</p>
           <dl class="facts">
             <div><dt>Unternehmen</dt><dd>Maximilian Locke – IT Freelancer</dd></div>
@@ -902,7 +780,7 @@
           </details>
           <details>
             <summary>Was kostet das?</summary>
-            <div class="answer"><p>Das hängt vom Umfang ab: Kleine Aufgaben rechne ich nach Aufwand ab, klar umrissene Projekte zum Festpreis und die laufende Betreuung als monatliche Pauschale. Für häufige Aufgaben gibt es <a href="#pakete">Pakete mit Festpreis</a>. Rückfragen und Angebot sind kostenlos.</p></div>
+            <div class="answer"><p>Das hängt vom Umfang ab: Kleine Aufgaben rechne ich nach Aufwand ab, klar umrissene Projekte zum Festpreis und die laufende Betreuung als monatliche Pauschale. Rückfragen und Angebot sind kostenlos.</p></div>
           </details>
           <details>
             <summary>Kann ich Sie anrufen?</summary>
@@ -976,12 +854,6 @@
                 <label for="f-thema">Worum geht es?</label>
                 <select id="f-thema" name="thema" required>
                   <option value="">Bitte wählen …</option>
-                  <optgroup label="Pakete mit Festpreis">
-                    <option>Paket: Server-Check</option>
-                    <option>Paket: Nextcloud oder Vaultwarden</option>
-                    <option>Paket: WireGuard-Fernzugriff</option>
-                    <option>Paket: Website ohne Tracking</option>
-                  </optgroup>
                   <option>Linux-Server einrichten</option>
                   <option>Wartung &amp; Betreuung</option>
                   <option>Fehlerbehebung / Störung</option>
