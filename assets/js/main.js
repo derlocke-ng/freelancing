@@ -255,3 +255,11 @@
     el.textContent = decodeURIComponent(location.pathname);
   });
 })();
+
+/* Paket-Knöpfe: Thema im Anfrage-Assistenten vorauswählen */
+document.querySelectorAll('[data-paket]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    var sel = document.getElementById('f-thema');
+    if (sel) { sel.value = a.getAttribute('data-paket'); sel.dispatchEvent(new Event('change', { bubbles: true })); }
+  });
+});
