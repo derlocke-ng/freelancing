@@ -62,6 +62,7 @@
         <ul>
           <li><a href="#leistungen">Leistungen</a></li>
           <li><a href="#hosting">Hosting</a></li>
+          <li><a href="#pakete">Pakete</a></li>
           <li><a href="#referenzen">Portfolio</a></li>
           <li><a href="#stack">Tech-Stack</a></li>
           <li><a href="#ablauf">Ablauf</a></li>
@@ -98,7 +99,7 @@
           </p>
           <div class="cta-row">
             <a class="btn btn--primary btn--lg" href="#kontakt">
-              Kostenloses Erstgespräch
+              Projekt schriftlich anfragen
               <svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
             <a class="btn btn--ghost btn--lg" href="#referenzen">Portfolio ansehen</a>
@@ -363,6 +364,69 @@
           </article>
         </div>
         <p class="fineprint">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung).</p>
+      
+        <div class="pakete" id="pakete">
+          <header class="section-head">
+            <p class="eyebrow">Pakete</p>
+            <h2 id="pakete-title">Festpreise für häufige Aufgaben</h2>
+            <p>Sie wissen, was Sie brauchen? Dann wählen Sie ein Paket und beschreiben kurz Ihre Ausgangslage. Sie bekommen ein verbindliches Angebot per E-Mail – ganz ohne Termin. Los geht es nach der Vorauszahlung.</p>
+          </header>
+
+          <div class="models">
+            <article class="card model reveal">
+              <p class="model-kicker">Prüfen</p>
+              <h3>Server-Check</h3>
+              <p>Ein schriftlicher Bericht zu Ihrem Linux-Server, mit klaren Empfehlungen nach Dringlichkeit.</p>
+              <ul class="checklist">
+                <li>Updates, Firewall, SSH-Zugang, laufende Dienste</li>
+                <li>Backups: vorhanden, aktuell, wiederherstellbar?</li>
+                <li>Bericht als PDF – umsetzen können Sie selbst oder mit mir</li>
+              </ul>
+              <p class="model-price"><span>ab 180 € je Server</span></p>
+              <a class="btn btn--ghost btn--sm" href="#kontakt" data-paket="Paket: Server-Check">Paket anfragen</a>
+            </article>
+
+            <article class="card model reveal">
+              <p class="model-kicker">Einrichten</p>
+              <h3>Nextcloud oder Vaultwarden</h3>
+              <p>Eigene Cloud für Dateien, Kalender und Kontakte – oder ein Passwort-Manager für Familie, Verein oder Team.</p>
+              <ul class="checklist">
+                <li>Betrieb in der EU, mit HTTPS und täglichem Backup</li>
+                <li>Benutzer angelegt, Apps auf den Geräten verbunden</li>
+                <li>Kurzanleitung für Ihre Nutzer</li>
+              </ul>
+              <p class="model-price"><span>Einrichtung ab 290 € · Betrieb ab 15 € im Monat</span></p>
+              <a class="btn btn--ghost btn--sm" href="#kontakt" data-paket="Paket: Nextcloud oder Vaultwarden">Paket anfragen</a>
+            </article>
+
+            <article class="card model reveal">
+              <p class="model-kicker">Verbinden</p>
+              <h3>WireGuard-Fernzugriff</h3>
+              <p>Sicher von unterwegs ins Büro- oder Heimnetz – auf Server, Router oder Fritzbox.</p>
+              <ul class="checklist">
+                <li>VPN-Zugang eingerichtet und getestet</li>
+                <li>Bis zu fünf Geräte, Handys per QR-Code</li>
+                <li>Anleitung zum Hinzufügen weiterer Geräte</li>
+              </ul>
+              <p class="model-price"><span>ab 240 €</span></p>
+              <a class="btn btn--ghost btn--sm" href="#kontakt" data-paket="Paket: WireGuard-Fernzugriff">Paket anfragen</a>
+            </article>
+
+            <article class="card model reveal">
+              <p class="model-kicker">Gestalten</p>
+              <h3>Website ohne Tracking</h3>
+              <p>Bis zu fünf Seiten, schnell und ohne Baukasten – so wie meine <a href="https://derlocke-ng.github.io/webdemos/">Beispielseiten</a>.</p>
+              <ul class="checklist">
+                <li>Gestaltung passend zu Ihrem Betrieb oder Verein</li>
+                <li>Anfrageformular, Impressum- und Datenschutzseite eingebunden</li>
+                <li>Hosting in der EU, auf Wunsch mit Pflege</li>
+              </ul>
+              <p class="model-price"><span>ab 490 € · Hosting ab 8 € im Monat</span></p>
+              <a class="btn btn--ghost btn--sm" href="#kontakt" data-paket="Paket: Website ohne Tracking">Paket anfragen</a>
+            </article>
+          </div>
+          <p class="fineprint">Alle Preise sind Endpreise; gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Der genaue Preis steht im Angebot, das Sie nach Ihrer Beschreibung erhalten.</p>
+        </div>
       </div>
     </section>
 
@@ -404,6 +468,38 @@
                 Quellcode
               </a>
               <a class="btn btn--ghost btn--sm" href="https://kiwi-network.eu/docs/server/">Dokumentation</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Beispiel-Webseiten -->
+        <article class="case" aria-labelledby="case-webdemos">
+          <figure class="case-media reveal">
+            <div class="shot">
+              <div class="shot-bar" aria-hidden="true"><span></span><span></span><span></span><span class="shot-url">derlocke-ng.github.io/webdemos</span></div>
+              <img src="assets/img/projects/webdemos.webp" width="960" height="600" loading="lazy" decoding="async" alt="Übersicht der Beispiel-Webseiten mit einer Schreinerei, einem Sportverein und einer Physiotherapie-Praxis">
+            </div>
+            <figcaption>Drei Beispielseiten für erfundene Kunden – jede für das gebaut, was ihre Besucher erledigen wollen.</figcaption>
+          </figure>
+          <div class="case-copy reveal">
+            <p class="case-label">Webseiten für Betriebe und Vereine</p>
+            <h3 id="case-webdemos">Beispiel-Webseiten: Handwerk, Verein, Praxis</h3>
+            <p>So sieht eine Website von mir aus: kein Baukasten, keine Stockfotos, keine Tracker – dafür Inhalte, die den Besuchern direkt weiterhelfen.</p>
+            <ul class="checklist">
+              <li><strong>Schreinerei:</strong> Werkzeichnungen mit Maßen statt Stockfotos, Anfrage mit Maßen und Holzart</li>
+              <li><strong>Turnverein:</strong> Trainingsplan zum Filtern, „Heute in der Halle“ und eine Farbe pro Abteilung</li>
+              <li><strong>Physiotherapie:</strong> Körperkarte „Wo tut es weh?“ und Terminanfrage ohne Telefon</li>
+              <li>Jede Seite unter 200&nbsp;KB, ohne Cookies und ohne Anfragen an fremde Server</li>
+            </ul>
+            <ul class="chips">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>SVG</li><li>Barrierearm</li><li>GitHub Pages</li>
+            </ul>
+            <div class="case-links">
+              <a class="btn btn--ghost btn--sm" href="https://derlocke-ng.github.io/webdemos/">Beispiele ansehen</a>
+              <a class="btn btn--ghost btn--sm" href="https://github.com/derlocke-ng/webdemos">
+                <svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                Quellcode
+              </a>
             </div>
           </div>
         </article>
@@ -719,7 +815,7 @@
           </div>
           <div class="principle reveal">
             <span class="icon-tile"><svg class="i-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1-4.4A8.5 8.5 0 1 1 20.5 12Z"/></svg></span>
-            <div><h3>Klare Ansagen</h3><p>Vorab eine realistische Aufwandsschätzung. Wenn eine Aufgabe nicht zu meinen Kenntnissen passt, sage ich das.</p></div>
+            <div><h3>Schriftlich und nachvollziehbar</h3><p>Absprachen laufen per E-Mail oder Chat: Sie antworten, wann es Ihnen passt, und alles ist dokumentiert. Vorab gibt es eine realistische Schätzung – und wenn eine Aufgabe nicht zu meinen Kenntnissen passt, sage ich das.</p></div>
           </div>
         </div>
       </div>
@@ -731,18 +827,18 @@
         <header class="section-head">
           <p class="eyebrow">Ablauf</p>
           <h2 id="ablauf-title">So läuft ein Projekt ab</h2>
-          <p>Klare Schritte, keine Überraschungen – vom ersten Gespräch bis zur langfristigen Betreuung.</p>
+          <p>Klare Schritte, keine Überraschungen – von der ersten Nachricht bis zur langfristigen Betreuung.</p>
         </header>
         <ol class="steps">
           <li class="card step reveal">
             <span class="step-num" aria-hidden="true">01</span>
-            <h3>Erstgespräch</h3>
-            <p>Kostenlos und unverbindlich per Telefon oder Video. Sie schildern Ihr Anliegen, ich stelle die richtigen Fragen.</p>
+            <h3>Anfrage</h3>
+            <p>Sie beschreiben Ihr Anliegen per E-Mail oder über das Anfrageformular. Ich melde mich mit gezielten Rückfragen – kostenlos und unverbindlich.</p>
           </li>
           <li class="card step reveal">
             <span class="step-num" aria-hidden="true">02</span>
             <h3>Angebot</h3>
-            <p>Sie erhalten einen klaren Vorschlag mit Aufwand oder Festpreis – verständlich und ohne Kleingedrucktes.</p>
+            <p>Sie erhalten einen klaren Vorschlag mit Aufwand oder Festpreis – verständlich und ohne Kleingedrucktes. Nach Ihrer Zusage und der vereinbarten Vorauszahlung geht es los.</p>
           </li>
           <li class="card step reveal">
             <span class="step-num" aria-hidden="true">03</span>
@@ -752,7 +848,7 @@
           <li class="card step reveal">
             <span class="step-num" aria-hidden="true">04</span>
             <h3>Übergabe &amp; Betreuung</h3>
-            <p>Sie bekommen Dokumentation und Einweisung. Danach bleibe ich erreichbar – auf Wunsch mit Wartungsvertrag.</p>
+            <p>Sie bekommen Dokumentation und eine schriftliche Anleitung. Danach bleibe ich erreichbar – auf Wunsch mit Wartungsvertrag.</p>
           </li>
         </ol>
       </div>
@@ -806,11 +902,15 @@
           </details>
           <details>
             <summary>Was kostet das?</summary>
-            <div class="answer"><p>Das hängt vom Umfang ab: Kleine Aufgaben rechne ich nach Aufwand ab, klar umrissene Projekte zum Festpreis und die laufende Betreuung als monatliche Pauschale. Das Erstgespräch ist kostenlos, und Sie erhalten vorab immer ein verständliches Angebot.</p></div>
+            <div class="answer"><p>Das hängt vom Umfang ab: Kleine Aufgaben rechne ich nach Aufwand ab, klar umrissene Projekte zum Festpreis und die laufende Betreuung als monatliche Pauschale. Für häufige Aufgaben gibt es <a href="#pakete">Pakete mit Festpreis</a>. Rückfragen und Angebot sind kostenlos.</p></div>
+          </details>
+          <details>
+            <summary>Kann ich Sie anrufen?</summary>
+            <div class="answer"><p>Ich arbeite bewusst schriftlich – per E-Mail oder Chat. So haben wir beide jede Absprache dokumentiert, und Sie antworten, wann es Ihnen passt. Unter der Telefonnummer erreichen Sie einen Anrufbeantworter; ich antworte auf Nachrichten per E-Mail.</p></div>
           </details>
           <details>
             <summary>Wie schnell sind Sie bei einer Störung erreichbar?</summary>
-            <div class="answer"><p>Mit einem Betreuungsvertrag gelten fest vereinbarte Reaktionszeiten. Ohne Vertrag helfe ich so schnell, wie es meine Auslastung zulässt – sprechen Sie mich in dringenden Fällen gern direkt an.</p></div>
+            <div class="answer"><p>Mit einem Betreuungsvertrag gelten fest vereinbarte Reaktionszeiten. Ohne Vertrag helfe ich so schnell, wie es meine Auslastung zulässt – schreiben Sie in dringenden Fällen „Dringend“ in den Betreff.</p></div>
           </details>
           <details>
             <summary>Wo liegen meine Daten beim Hosting?</summary>
@@ -834,8 +934,8 @@
         <div class="contact-copy">
           <header class="section-head">
             <p class="eyebrow">Kontakt</p>
-            <h2 id="kontakt-title">Lassen Sie uns über Ihr Projekt sprechen</h2>
-            <p>Schreiben Sie mir kurz, worum es geht – ich melde mich in der Regel innerhalb von ein bis zwei Werktagen. Das Erstgespräch ist kostenlos und unverbindlich.</p>
+            <h2 id="kontakt-title">Schreiben Sie mir, worum es geht</h2>
+            <p>Beschreiben Sie kurz Ihr Anliegen – am einfachsten mit dem Anfrage-Assistenten. Ich antworte in der Regel innerhalb von ein bis zwei Werktagen per E-Mail, mit Rückfragen oder direkt mit einem Angebot.</p>
           </header>
           <ul class="contact-list">
             <li>
@@ -876,6 +976,12 @@
                 <label for="f-thema">Worum geht es?</label>
                 <select id="f-thema" name="thema" required>
                   <option value="">Bitte wählen …</option>
+                  <optgroup label="Pakete mit Festpreis">
+                    <option>Paket: Server-Check</option>
+                    <option>Paket: Nextcloud oder Vaultwarden</option>
+                    <option>Paket: WireGuard-Fernzugriff</option>
+                    <option>Paket: Website ohne Tracking</option>
+                  </optgroup>
                   <option>Linux-Server einrichten</option>
                   <option>Wartung &amp; Betreuung</option>
                   <option>Fehlerbehebung / Störung</option>
